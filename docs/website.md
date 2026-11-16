@@ -33,8 +33,9 @@ root or a GitHub project subpath.
   individually, each checkbox group has a clear action, and Clear filters resets
   all groups. Papers are deduplicated by their data IDs.
 - On desktop, use **Filters** at the top of the sidebar to show the filters and
-  **Topics** to return to categories. **Search venues** narrows the Venue options
-  while keeping current selections.
+  **Topics** to return to categories. On mobile, open **Filters** beside the
+  search box. **Search venues** narrows the Venue options while keeping current
+  selections.
 - Option counts reflect the search and other filter groups. The group's own
   selections are excluded so other choices in the same group remain comparable.
 - The `with code` count in the collection header toggles a filter for papers
@@ -55,11 +56,12 @@ root or a GitHub project subpath.
   Multiselect groups use repeated parameters, such as `year=2024&year=2025`;
   existing links with a single year, venue, or CCF rank remain supported.
   The default theme is light. A manually chosen theme is stored in this browser.
-- On desktop, **Copy link** at the top right of a paper card copies its direct
+- **Copy link** at the top right of a paper card copies its direct
   link. Opening it loads and scrolls to that paper, even past the first 12 results.
-- On desktop, **About & Cite** beside **GitHub** shows the project citation and
-  links to recommend a paper or report an error. **Copy BibTeX** copies the same
-  entry as the [README](../README.md#citation). Update both if the citation changes.
+- **About & Cite** shows the project citation and links to recommend a paper or
+  report an error. On mobile, find it next to **GitHub** in the **More** menu.
+  **Copy BibTeX** copies the same entry as the [README](../README.md#citation).
+  Update both if the citation changes.
 - Mobile filters open in a keyboard-accessible drawer. Escape, Close, or Show
   papers dismisses it. `/` focuses search.
 

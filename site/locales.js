@@ -13,6 +13,7 @@ const chineseStrings = {
   'Papers on testing, verification, and repair of deep neural networks.': ['收录深度神经网络测试、验证与修复相关论文。', '收錄深度神經網路測試、驗證與修復相關論文。'],
   'Language': ['界面语言', '介面語言'],
   'Language: {language}': ['界面语言：{language}', '介面語言：{language}'],
+  'More': ['更多', '更多'],
   'Switch to dark mode': ['切换到深色模式', '切換至深色模式'],
   'Switch to light mode': ['切换到浅色模式', '切換至淺色模式'],
   '{count} paper': ['{count} 篇论文', '{count} 篇論文'],

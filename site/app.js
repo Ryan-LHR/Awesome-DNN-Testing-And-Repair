@@ -17,6 +17,7 @@ const symbols = {
   close: '<path d="m6 6 12 12M18 6 6 18"/>',
   book: '<path d="M12 6.5C9.5 4.5 6.5 4 3 4.5v14c3.5-.5 6.5 0 9 2 2.5-2 5.5-2.5 9-2v-14c-3.5-.5-6.5 0-9 2v14"/>',
   website: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18-5-5-5-13 0-18Z"/>',
+  more: '<circle cx="5" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.5" fill="currentColor" stroke="none"/>',
 };
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${symbols[name]}</svg>`;
 const resourceIcons = {"paper": "<svg aria-hidden=\"true\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path d=\"M0 1.75A.75.75 0 0 1 .75 1h4.253c1.227 0 2.317.59 3 1.501A3.743 3.743 0 0 1 11.006 1h4.245a.75.75 0 0 1 .75.75v10.5a.75.75 0 0 1-.75.75h-4.507a2.25 2.25 0 0 0-1.591.659l-.622.621a.75.75 0 0 1-1.06 0l-.622-.621A2.25 2.25 0 0 0 5.258 13H.75a.75.75 0 0 1-.75-.75Zm7.251 10.324.004-5.073-.002-2.253A2.25 2.25 0 0 0 5.003 2.5H1.5v9h3.757a3.75 3.75 0 0 1 1.994.574ZM8.755 4.75l-.004 7.322a3.752 3.752 0 0 1 1.992-.572H14.5v-9h-3.495a2.25 2.25 0 0 0-2.25 2.25Z\"/></svg>", "code": "<svg aria-hidden=\"true\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\"><path d=\"M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656\"/></svg>", "arxiv": "<span class=\"arxiv-mark\" aria-hidden=\"true\"></span>"};
@@ -131,17 +132,25 @@ function initLanguageMenu() {
     url.searchParams.set('lang', next);
     location.assign(url);
   });
-  dropdown.addEventListener('keydown', event => {
-    if (event.key !== 'Escape' || !dropdown.open) return;
-    event.preventDefault();
-    dropdown.open = false;
-    trigger.focus();
+}
+
+function initHeaderMenus() {
+  const menus = document.querySelectorAll('.masthead-actions details');
+  menus.forEach(menu => {
+    menu.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !menu.open) return;
+      event.preventDefault();
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    });
+    menu.addEventListener('focusout', event => {
+      if (event.relatedTarget && !menu.contains(event.relatedTarget)) menu.open = false;
+    });
   });
   document.addEventListener('click', event => {
-    if (!dropdown.contains(event.target)) dropdown.open = false;
-  });
-  dropdown.addEventListener('focusout', event => {
-    if (event.relatedTarget && !dropdown.contains(event.relatedTarget)) dropdown.open = false;
+    menus.forEach(menu => {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
   });
 }
 
@@ -159,7 +168,16 @@ function initAboutDialog() {
     status.textContent = '';
   }
 
-  document.querySelector('.about-trigger').onclick = () => dialog.showModal();
+  document.querySelectorAll('.about-trigger').forEach(button => {
+    button.onclick = () => {
+      const menu = button.closest('.more-dropdown');
+      if (menu) {
+        menu.open = false;
+        menu.querySelector('summary').focus({ preventScroll: true });
+      }
+      dialog.showModal();
+    };
+  });
   dialog.querySelector('.about-close').onclick = () => dialog.close();
   dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog.addEventListener('close', () => {
@@ -200,25 +218,29 @@ async function init() {
   const data = await response.json();
   papers = [...new Map(data.map(paper => [paper.id, paper])).values()];
   const years = papers.map(yearOf);
+  const projectActions = `
+    <button type="button" class="about-trigger" aria-haspopup="dialog" aria-controls="about-dialog">${icon('book')}<span>${t('About & Cite')}</span></button>
+    <a class="github-link" href="${repo}" target="_blank" rel="noreferrer">${resourceIcons.code}<span>GitHub</span></a>`;
   document.querySelector('#app').innerHTML = `
     <svg class="icon-filters" aria-hidden="true"><defs><filter id="arxiv-white-to-alpha" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -3 -3 -3 9 0"/></filter></defs></svg>
     <div class="shell">
       <header class="masthead">
         <a class="wordmark" href="${escape(collectionURL().href)}" aria-label="${t('Awesome DNN Testing and Repair')}"><strong>awesome<span>.</span></strong><small>${t('DNN Testing & Repair')}</small></a>
         <div class="masthead-actions">
-          <div class="header-project">
-            <button type="button" class="about-trigger" aria-haspopup="dialog" aria-controls="about-dialog">${icon('book')}<span>${t('About & Cite')}</span></button>
-            <a class="github-link" href="${repo}" target="_blank" rel="noreferrer"><span class="header-github-mark">${resourceIcons.code}</span><span>GitHub</span><span class="header-github-arrow">${icon('arrow')}</span></a>
-          </div>
+          <div class="header-project">${projectActions}</div>
           <div class="header-preferences">
             <details class="language-dropdown">
               <summary class="language-trigger" aria-label="${escape(t('Language: {language}', { language: languageNames.get(language) }))}">${icon('website')}<span lang="${language}">${languageNames.get(language)}</span></summary>
-              <div class="language-menu" role="group" aria-label="${t('Language')}">
+              <div class="header-menu language-menu" role="group" aria-label="${t('Language')}">
                 ${[...languageNames].map(([id, label]) => `<button type="button" lang="${id}" data-language="${id}" aria-pressed="${id === language}">${label}${id === language ? icon('check') : ''}</button>`).join('')}
               </div>
             </details>
             <button type="button" class="theme-switch" aria-label="${t('Switch to dark mode')}">${icon('moon')}</button>
           </div>
+          <details class="more-dropdown">
+            <summary class="more-trigger" aria-label="${t('More')}">${icon('more')}</summary>
+            <div class="header-menu project-menu">${projectActions}</div>
+          </details>
         </div>
       </header>
       <section class="introduction" aria-label="${t('About this collection')}">
@@ -286,6 +308,7 @@ async function init() {
   setTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
   document.querySelector('.theme-switch').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
   initLanguageMenu();
+  initHeaderMenus();
   initAboutDialog();
   const dialog = document.querySelector('#filter-dialog');
   const sidebar = document.querySelector('#sidebar');
@@ -329,8 +352,19 @@ async function init() {
     document.body.classList.remove('filters-open');
     document.querySelector('.mobile-filters').focus({ preventScroll: true });
   });
-  matchMedia('(min-width: 801px)').addEventListener('change', event => { if (event.matches && dialog.open) closeFilters(); });
-  document.querySelector('#search').oninput = event => { state.query = event.target.value; state.limit = 12; render(); };
+  const desktop = matchMedia('(min-width: 801px)');
+  const search = document.querySelector('#search');
+  const more = document.querySelector('.more-dropdown');
+  const updateLayout = () => {
+    search.placeholder = t(desktop.matches ? 'Search papers, authors, or keywords' : 'Search papers');
+    if (desktop.matches) {
+      more.open = false;
+      if (dialog.open) closeFilters();
+    }
+  };
+  desktop.addEventListener('change', updateLayout);
+  updateLayout();
+  search.oninput = event => { state.query = event.target.value; state.limit = 12; render(); };
   document.querySelector('#sort').onchange = event => { state.oldest = event.target.value === 'oldest'; render(); };
   document.querySelector('.with-code').onclick = () => {
     state.withCode = !state.withCode;
