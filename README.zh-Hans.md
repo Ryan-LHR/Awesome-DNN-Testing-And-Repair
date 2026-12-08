@@ -5,7 +5,7 @@
 <h1 align="center">Awesome DNN Testing and Repair</h1>
 
 <p align="center">
-<a href="#papers"><img alt="Papers" src="https://img.shields.io/badge/Papers-147-00629B?style=flat" /></a> <a href="data/papers.json"><img alt="With code" src="https://img.shields.io/badge/With%20code-90-B45309?style=flat" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Ryan-LHR/awesome-dnn-testing-and-repair?style=flat&amp;label=Stars&amp;color=E2BF46" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Ryan-LHR/awesome-dnn-testing-and-repair?style=flat&amp;label=Forks&amp;color=00629B" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair"><img alt="Visitors" src="https://komarev.com/ghpvc/?username=Ryan-LHR-awesome-dnn-testing-and-repair&amp;label=Visitors&amp;color=1283c3&amp;style=flat" /></a> <a href="data/papers.json"><img alt="Data" src="https://img.shields.io/badge/Data-JSON-087CA7?style=flat" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Ryan-LHR/awesome-dnn-testing-and-repair?style=flat&amp;label=Last%20commit&amp;color=087CA7" /></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-E2BF46?style=flat" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/pulls"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-21865B?style=flat" /></a>
+<a href="#papers"><img alt="Papers" src="https://img.shields.io/badge/Papers-148-00629B?style=flat" /></a> <a href="data/papers.json"><img alt="With code" src="https://img.shields.io/badge/With%20code-91-B45309?style=flat" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Ryan-LHR/awesome-dnn-testing-and-repair?style=flat&amp;label=Stars&amp;color=E2BF46" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/forks"><img alt="Forks" src="https://img.shields.io/github/forks/Ryan-LHR/awesome-dnn-testing-and-repair?style=flat&amp;label=Forks&amp;color=00629B" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair"><img alt="Visitors" src="https://komarev.com/ghpvc/?username=Ryan-LHR-awesome-dnn-testing-and-repair&amp;label=Visitors&amp;color=1283c3&amp;style=flat" /></a> <a href="data/papers.json"><img alt="Data" src="https://img.shields.io/badge/Data-JSON-087CA7?style=flat" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Ryan-LHR/awesome-dnn-testing-and-repair?style=flat&amp;label=Last%20commit&amp;color=087CA7" /></a> <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-E2BF46?style=flat" /></a> <a href="https://github.com/Ryan-LHR/awesome-dnn-testing-and-repair/pulls"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-21865B?style=flat" /></a>
 </p>
 
 <p align="center">
@@ -26,11 +26,11 @@
 
 <!-- BEGIN GENERATED OVERVIEW -->
 
-- **[研究论文](#research-papers)** (142)
+- **[研究论文](#research-papers)** (143)
   - [覆盖度量](#coverage-metrics) (24)
   - [测试生成](#test-generation) (43)
   - [测试选择与排序](#test-selection-and-prioritization) (43)
-  - [模型修复](#model-repair) (40)
+  - [模型修复](#model-repair) (41)
   - [DNN 验证](#dnn-verification) (3)
   - [其他](#other) (2)
 - **[综述](#surveys)** (5)
@@ -73,11 +73,11 @@
 
 <!-- BEGIN GENERATED RECENT PAPERS -->
 
-*2026-10-11 — 2026-11-11*
+*2026-11-08 — 2026-12-08*
 
 | 日期 | 论文 | 来源 | 链接 |
 | :---: | --- | :---: | --- |
-| 2026-11-04 | **Orbit Audits** — Consistency Is Not Understanding: Orbit Audits for Neural Field Weight Readers | arXiv（预印本） | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2611.05798) |
+| 2026-12-02 | **Bench-DoReMi** — Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | arXiv（预印本） | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi) |
 
 <!-- END GENERATED RECENT PAPERS -->
 
@@ -277,6 +277,7 @@
 
 | 年份 | 简称 | 标题 | 链接 | 来源 |
 | :---: | --- | --- | --- | :---: |
+| 2026 | **Bench-DoReMi** | Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi) | arXiv（预印本） |
 | 2026 | **SMiR** | SMiR: Minimizing Side Effects in Repairing Specific Misclassifications for Deep Neural Networks | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3771545)<br>[![Code](assets/badges/code.svg)](https://github.com/AnonymousSE4AI/SMiR) | TOSEM |
 | 2025 | **AutoRIC** | AutoRIC: Automated Neural Network Repairing Based on Constrained Optimization | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3690634)<br>[![Code](assets/badges/code.svg)](https://github.com/Anonymous89000/AutoRIC) | TOSEM |
 | 2025 | **DEFault** | Improved Detection and Diagnosis of Faults in Deep Neural Networks Using Hierarchical and Explainable Classification | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1109/icse55347.2025.00224)<br>[![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2501.12560)<br>[![Code](assets/badges/code.svg)](https://github.com/SigmaJahan/DEFault-DNN-Debugging)<br>[![Website](assets/badges/website.svg)](https://default-ai.com/) | ICSE<br>2025 |
