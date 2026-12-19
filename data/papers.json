@@ -7253,7 +7253,8 @@
     "paper_url": "https://arxiv.org/abs/2612.04093",
     "alias": "Bench-DoReMi",
     "categories": [
-      "Model Repair"
+      "Model Repair",
+      "Empirical Studies"
     ],
     "target_model_types": [
       "Non-LLM DNN"
@@ -7273,11 +7274,12 @@
       "online_year": null,
       "first_public_year": 2026,
       "first_public_date": "2026-12-02",
-      "checked_on": "2026-12-08"
+      "checked_on": "2026-12-19"
     },
     "doi": null,
     "arxiv_url": "https://arxiv.org/abs/2612.04093",
     "code_url": "https://github.com/HeartyHaven/Bench-DoReMi",
+    "website_url": "https://ryanchen20071105-dotcom.github.io/bench-doremi/",
     "evidence": [
       {
         "url": "https://arxiv.org/abs/2612.04093",
@@ -7288,8 +7290,13 @@
         "url": "https://github.com/HeartyHaven/Bench-DoReMi",
         "label": "Author code repository",
         "supports": "Code and data"
+      },
+      {
+        "url": "https://ryanchen20071105-dotcom.github.io/bench-doremi/",
+        "label": "Author project website",
+        "supports": "Project website linked from the author code repository"
       }
     ],
-    "notes": "Benchmark for repairing faulty non-LLM domain classifiers (ResNet-18, DistilBERT, small MLP) by direct weight edits, with LLMs as the editors; filed under Model Repair."
+    "notes": "Benchmark and empirical evaluation of LLM-based weight editing to repair faulty non-LLM domain classifiers (ResNet-18, DistilBERT, small MLP); filed under Model Repair and Empirical Studies. LLMs are the editors, not the repaired target models."
   }
 ]

@@ -34,7 +34,7 @@ This collection focuses on testing, verifying, and repairing deep neural network
   - [DNN Verification](#dnn-verification) (3)
   - [Other](#other) (2)
 - **[Surveys](#surveys)** (2)
-- **[Empirical Studies](#empirical-studies)** (17)
+- **[Empirical Studies](#empirical-studies)** (18)
 
 <!-- END GENERATED OVERVIEW -->
 
@@ -73,11 +73,11 @@ Collected papers published in the past month, including preprints, with confirme
 
 <!-- BEGIN GENERATED RECENT PAPERS -->
 
-*2026-11-08 — 2026-12-08*
+*2026-11-19 — 2026-12-19*
 
 | Date | Paper | Venue | Links |
 | :---: | --- | :---: | --- |
-| 2026-12-02 | **Bench-DoReMi** — Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | arXiv (preprint) | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi) |
+| 2026-12-02 | **Bench-DoReMi** — Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | arXiv (preprint) | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi)<br>[![Website](assets/badges/website.svg)](https://ryanchen20071105-dotcom.github.io/bench-doremi/) |
 
 <!-- END GENERATED RECENT PAPERS -->
 
@@ -267,7 +267,7 @@ Within each category, papers are grouped by target model type: Non-LLM DNNs, LLM
 
 | Year | Name | Title | Links | Venue |
 | :---: | --- | --- | --- | :---: |
-| 2026 | **Bench-DoReMi** | Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi) | arXiv (preprint) |
+| 2026 | **Bench-DoReMi** | Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi)<br>[![Website](assets/badges/website.svg)](https://ryanchen20071105-dotcom.github.io/bench-doremi/) | arXiv (preprint) |
 | 2026 | **SMiR** | SMiR: Minimizing Side Effects in Repairing Specific Misclassifications for Deep Neural Networks | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3771545)<br>[![Code](assets/badges/code.svg)](https://github.com/AnonymousSE4AI/SMiR) | TOSEM |
 | 2025 | **AutoRIC** | AutoRIC: Automated Neural Network Repairing Based on Constrained Optimization | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3690634)<br>[![Code](assets/badges/code.svg)](https://github.com/Anonymous89000/AutoRIC) | TOSEM |
 | 2025 | **DEFault** | Improved Detection and Diagnosis of Faults in Deep Neural Networks Using Hierarchical and Explainable Classification | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1109/icse55347.2025.00224)<br>[![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2501.12560)<br>[![Code](assets/badges/code.svg)](https://github.com/SigmaJahan/DEFault-DNN-Debugging)<br>[![Website](assets/badges/website.svg)](https://default-ai.com/) | ICSE<br>2025 |
@@ -354,6 +354,7 @@ Within each category, papers are grouped by target model type: Non-LLM DNNs, LLM
 
 | Year | Name | Title | Links | Venue |
 | :---: | --- | --- | --- | :---: |
+| 2026 | **Bench-DoReMi** | Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi)<br>[![Website](assets/badges/website.svg)](https://ryanchen20071105-dotcom.github.io/bench-doremi/) | arXiv (preprint) |
 | 2026 | **Orbit Audits** | Consistency Is Not Understanding: Orbit Audits for Neural Field Weight Readers | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2611.05798) | arXiv (preprint) |
 | 2025 | — | Assessing the Robustness of Test Selection Methods for Deep Neural Networks | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3715693)<br>[![Code](assets/badges/code.svg)](https://anonymous.4open.science/r/Robust-testing-test-selection-3F83/) | TOSEM |
 | 2024 | — | Can Coverage Criteria Guide Failure Discovery for Image Classifiers? An Empirical Study | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3672446) | TOSEM |
