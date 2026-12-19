@@ -69,15 +69,17 @@
 
 ### 近期论文
 
-展示本库中最近一个月发表且日期已确认的论文，包含预印本。[日期规则](data/README.md#简体中文)。
+展示本库中最近 3 个月发表且日期已确认的论文，包含预印本。[日期规则](data/README.md#简体中文)。
 
 <!-- BEGIN GENERATED RECENT PAPERS -->
 
-*2026-11-19 — 2026-12-19*
+*2026-09-19 — 2026-12-19*
 
 | 日期 | 论文 | 来源 | 链接 |
 | :---: | --- | :---: | --- |
 | 2026-12-02 | **Bench-DoReMi** — Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | arXiv（预印本） | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi)<br>[![Website](assets/badges/website.svg)](https://ryanchen20071105-dotcom.github.io/bench-doremi/) |
+| 2026-11-04 | **Orbit Audits** — Consistency Is Not Understanding: Orbit Audits for Neural Field Weight Readers | arXiv（预印本） | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2611.05798) |
+| 2026-10-07 | **DuFP** — When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs | ASE<br>2026 | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3832783.3834351)<br>[![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2609.34703)<br>[![Code](assets/badges/code.svg)](https://github.com/Ryan-LHR/DuFP) |
 
 <!-- END GENERATED RECENT PAPERS -->
 

@@ -61,6 +61,7 @@ BADGES = {
 }
 OVERVIEW_BEGIN_MARKER = "<!-- BEGIN GENERATED OVERVIEW -->"
 OVERVIEW_END_MARKER = "<!-- END GENERATED OVERVIEW -->"
+RECENT_MONTHS = 3
 RECENT_BEGIN_MARKER = "<!-- BEGIN GENERATED RECENT PAPERS -->"
 RECENT_END_MARKER = "<!-- END GENERATED RECENT PAPERS -->"
 RECOMMENDED_BEGIN_MARKER = "<!-- BEGIN GENERATED RECOMMENDED PAPERS -->"
@@ -374,8 +375,10 @@ def render_venue(paper, language="en"):
 
 def render_recent_papers(papers, end, language="en"):
     labels = ZH_HANS_LABELS if language == "zh-Hans" else {}
-    previous_month = end.replace(day=1) - timedelta(days=1)
-    start = previous_month.replace(day=min(end.day, previous_month.day))
+    start = end
+    for _ in range(RECENT_MONTHS):
+        start = start.replace(day=1) - timedelta(days=1)
+    start = start.replace(day=min(end.day, start.day))
     matches = []
     for paper in papers:
         field = "first_public_date" if paper["publication_type"] == "preprint" else "publication_date"

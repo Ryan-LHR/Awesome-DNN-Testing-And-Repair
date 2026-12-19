@@ -69,15 +69,17 @@ For a richer browsing experience, explore the interactive paper browser.
 
 ### Recent Papers
 
-Collected papers published in the past month, including preprints, with confirmed dates. [Date policy](data/README.md#english).
+Papers and preprints in this collection with confirmed publication dates in the past three months. [Date policy](data/README.md#english).
 
 <!-- BEGIN GENERATED RECENT PAPERS -->
 
-*2026-11-19 — 2026-12-19*
+*2026-09-19 — 2026-12-19*
 
 | Date | Paper | Venue | Links |
 | :---: | --- | :---: | --- |
 | 2026-12-02 | **Bench-DoReMi** — Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information? | arXiv (preprint) | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2612.04093)<br>[![Code](assets/badges/code.svg)](https://github.com/HeartyHaven/Bench-DoReMi)<br>[![Website](assets/badges/website.svg)](https://ryanchen20071105-dotcom.github.io/bench-doremi/) |
+| 2026-11-04 | **Orbit Audits** — Consistency Is Not Understanding: Orbit Audits for Neural Field Weight Readers | arXiv (preprint) | [![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2611.05798) |
+| 2026-10-07 | **DuFP** — When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs | ASE<br>2026 | [![Paper](assets/badges/paper.svg)](https://doi.org/10.1145/3832783.3834351)<br>[![arXiv](assets/badges/arxiv.svg)](https://arxiv.org/abs/2609.34703)<br>[![Code](assets/badges/code.svg)](https://github.com/Ryan-LHR/DuFP) |
 
 <!-- END GENERATED RECENT PAPERS -->
 
